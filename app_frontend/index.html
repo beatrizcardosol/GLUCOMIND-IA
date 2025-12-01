@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GlucoMind IA | Previsão de Diabetes via Machine Learning</title>
+
+    <!-- CSS EXTERNO -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <nav>
+        <div class="logo">GlucoMind<span>IA</span></div>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">Sobre</a></li>
+          <li><a href="#prediction">Previsão</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- HERO SECTION COM A FOTO -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <h1>Descubra seu risco de diabetes com inteligência artificial</h1>
+        <p>
+          Nossos algoritmos analisam dados
+          clínicos com precisão para ajudar você a cuidar do que mais importa:
+          sua saúde. Lembre-se: esta análise não substitui um diagnóstico
+          médico. Trata-se apenas de uma previsão baseada em dados, que pode não
+          ser 100% precisa.
+        </p>
+        <a href="#prediction" class="btn-cta">Fazer análise gratuita</a>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?q=80&w=800&auto=format&fit=crop"
+          alt="Mãos segurando um coração vermelho com estetoscópio"
+        />
+      </div>
+    </section>
+
+    <!-- SOBRE A IA -->
+    <section id="about" class="about">
+      <div class="section-header">
+        <h2>Como a IA avalia sua saúde?</h2>
+        <p>
+          Utilizamos as principais variáveis médicas globais para identificação
+          de risco.
+        </p>
+      </div>
+
+      <div class="variables-grid">
+        <div class="var-card">
+          <h3>🧪 Glicose & HbA1c</h3>
+          <p>
+            Níveis de açúcar no sangue e hemoglobina glicada são os indicadores
+            mais fortes.
+          </p>
+        </div>
+        <div class="var-card">
+          <h3>⚖️ IMC (BMI)</h3>
+          <p>
+            O índice de massa corporal ajuda a identificar sobrepeso, um fator
+            de risco chave.
+          </p>
+        </div>
+        <div class="var-card">
+          <h3>❤️ Histórico Cardíaco</h3>
+          <p>
+            Hipertensão e doenças cardíacas prévias são correlacionadas ao
+            diabetes.
+          </p>
+        </div>
+        <div class="var-card">
+          <h3>🚬 Estilo de Vida</h3>
+          <p>
+            Fatores como tabagismo e idade são ponderados pelo nosso algoritmo.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMULÁRIO -->
+    <section id="prediction" class="prediction-section">
+      <div class="form-wrapper">
+        <div class="section-header" style="margin-bottom: 2rem">
+          <h2>Calculadora de Risco</h2>
+          <p>Insira seus dados clínicos (Simulação baseada em Dataset Real)</p>
+        </div>
+
+        <form id="diabetesForm">
+          <div class="form-grid">
+            <div class="form-group">
+              <label>Gênero</label>
+              <select id="gender" required>
+                <option value="">Selecione...</option>
+                <option value="Male">Masculino</option>
+                <option value="Female">Feminino</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>Idade</label>
+              <input type="number" id="age" placeholder="Ex: 45" required />
+            </div>
+
+            <div class="form-group">
+              <label>Hipertensão?</label>
+              <select id="hypertension">
+                <option value="0">Não</option>
+                <option value="1">Sim</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>Doença Cardíaca?</label>
+              <select id="heart_disease">
+                <option value="0">Não</option>
+                <option value="1">Sim</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>Histórico de Tabagismo</label>
+              <select id="smoking_history">
+                <option value="never">Nunca fumou</option>
+                <option value="former">Ex-fumante</option>
+                <option value="current">Fumante atual</option>
+                <option value="No Info">Sem informação</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>IMC (Ex: 27.5)</label>
+              <input
+                type="number"
+                id="bmi"
+                step="0.01"
+                placeholder="27.5"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label>HbA1c Level (Ex: 5.5)</label>
+              <input
+                type="number"
+                id="hba1c"
+                step="0.1"
+                placeholder="5.5"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label>Nível Glicose (mg/dL)</label>
+              <input type="number" id="glucose" placeholder="140" required />
+            </div>
+
+            <button type="submit" class="btn-submit">
+              Calcular Risco Agora
+            </button>
+          </div>
+        </form>
+
+        <div id="resultContainer" class="result-container">
+          <div id="resultCard" class="result-card">
+            <h3 id="resultTitle" style="font-size: 1.5rem; margin-bottom: 10px">
+              --
+            </h3>
+            <div class="risk-bar-bg">
+              <div id="riskBarFill" class="risk-bar-fill"></div>
+            </div>
+            <p id="resultDesc">Resultado gerado pela IA.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer id="contact">
+      <p>&copy; 2024 GlucoMind IA. Previsão Inteligente.</p>
+    </footer>
+
+    <!-- JS EXTERNO -->
+    <script src="script.js"></script>
+  </body>
+</html>
