@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>GlucoMind IA | Previsão de Diabetes via Machine Learning</title>
+    <title>GlucoMind AI | Diabetes Prediction Using Machine Learning</title>
 
-    <!-- CSS EXTERNO -->
+    <!-- EXTERNAL CSS -->
     <link rel="stylesheet" href="style.css" />
   </head>
 
@@ -13,130 +13,124 @@
     <!-- HEADER -->
     <header>
       <nav>
-        <div class="logo">GlucoMind<span>IA</span></div>
+        <div class="logo">GlucoMind<span>AI</span></div>
         <ul class="nav-links">
           <li><a href="#home">Home</a></li>
-          <li><a href="#about">Sobre</a></li>
-          <li><a href="#prediction">Previsão</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#prediction">Prediction</a></li>
         </ul>
       </nav>
     </header>
 
-    <!-- HERO SECTION COM A FOTO -->
+    <!-- HERO SECTION -->
     <section id="home" class="hero">
       <div class="hero-text">
-        <h1>Descubra seu risco de diabetes com inteligência artificial</h1>
+        <h1>Discover your diabetes risk with artificial intelligence</h1>
         <p>
-          Nossos algoritmos analisam dados
-          clínicos com precisão para ajudar você a cuidar do que mais importa:
-          sua saúde. Lembre-se: esta análise não substitui um diagnóstico
-          médico. Trata-se apenas de uma previsão baseada em dados, que pode não
-          ser 100% precisa.
+          Our algorithms analyze clinical data with precision to help you take care of what matters most: your health.
+          Remember: this analysis does not replace a medical diagnosis. It is only a prediction based on data and may not
+          be 100% accurate.
         </p>
-        <a href="#prediction" class="btn-cta">Fazer análise gratuita</a>
+        <a href="#prediction" class="btn-cta">Get Free Analysis</a>
       </div>
 
       <div class="hero-image">
         <img
           src="https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?q=80&w=800&auto=format&fit=crop"
-          alt="Mãos segurando um coração vermelho com estetoscópio"
+          alt="Hands holding a red heart with a stethoscope"
         />
       </div>
     </section>
 
-    <!-- SOBRE A IA -->
+    <!-- ABOUT SECTION -->
     <section id="about" class="about">
       <div class="section-header">
-        <h2>Como a IA avalia sua saúde?</h2>
+        <h2>How does the AI evaluate your health?</h2>
         <p>
-          Utilizamos as principais variáveis médicas globais para identificação
-          de risco.
+          We use key global medical variables to identify risk levels.
         </p>
       </div>
 
       <div class="variables-grid">
         <div class="var-card">
-          <h3>🧪 Glicose & HbA1c</h3>
+          <h3>🧪 Glucose & HbA1c</h3>
           <p>
-            Níveis de açúcar no sangue e hemoglobina glicada são os indicadores
-            mais fortes.
+            Blood sugar and glycated hemoglobin levels are the strongest indicators.
           </p>
         </div>
         <div class="var-card">
-          <h3>⚖️ IMC (BMI)</h3>
+          <h3>⚖️ BMI</h3>
           <p>
-            O índice de massa corporal ajuda a identificar sobrepeso, um fator
-            de risco chave.
+            The body mass index helps identify overweight, a major risk factor.
           </p>
         </div>
         <div class="var-card">
-          <h3>❤️ Histórico Cardíaco</h3>
+          <h3>❤️ Cardiac History</h3>
           <p>
-            Hipertensão e doenças cardíacas prévias são correlacionadas ao
-            diabetes.
+            Hypertension and previous heart conditions are correlated with diabetes.
           </p>
         </div>
         <div class="var-card">
-          <h3>🚬 Estilo de Vida</h3>
+          <h3>🚬 Lifestyle</h3>
           <p>
-            Fatores como tabagismo e idade são ponderados pelo nosso algoritmo.
+            Factors such as smoking and age are weighted by our algorithm.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- FORMULÁRIO -->
+    <!-- PREDICTION FORM -->
     <section id="prediction" class="prediction-section">
       <div class="form-wrapper">
         <div class="section-header" style="margin-bottom: 2rem">
-          <h2>Calculadora de Risco</h2>
-          <p>Insira seus dados clínicos (Simulação baseada em Dataset Real)</p>
+          <h2>Risk Calculator</h2>
+          <p>Enter your clinical data (Simulation based on a Real Dataset)</p>
         </div>
 
         <form id="diabetesForm">
           <div class="form-grid">
             <div class="form-group">
-              <label>Gênero</label>
+              <label>Gender</label>
               <select id="gender" required>
-                <option value="">Selecione...</option>
-                <option value="Male">Masculino</option>
-                <option value="Female">Feminino</option>
+                <option value="">Select...</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
               </select>
             </div>
 
             <div class="form-group">
-              <label>Idade</label>
-              <input type="number" id="age" placeholder="Ex: 45" required />
+              <label>Age</label>
+              <input type="number" id="age" placeholder="e.g. 45" required />
             </div>
 
             <div class="form-group">
-              <label>Hipertensão?</label>
+              <label>Hypertension?</label>
               <select id="hypertension">
-                <option value="0">Não</option>
-                <option value="1">Sim</option>
+                <option value="0">No</option>
+                <option value="1">Yes</option>
               </select>
             </div>
 
             <div class="form-group">
-              <label>Doença Cardíaca?</label>
+              <label>Heart Disease?</label>
               <select id="heart_disease">
-                <option value="0">Não</option>
-                <option value="1">Sim</option>
+                <option value="0">No</option>
+                <option value="1">Yes</option>
               </select>
             </div>
 
             <div class="form-group">
-              <label>Histórico de Tabagismo</label>
+              <label>Smoking History</label>
               <select id="smoking_history">
-                <option value="never">Nunca fumou</option>
-                <option value="former">Ex-fumante</option>
-                <option value="current">Fumante atual</option>
-                <option value="No Info">Sem informação</option>
+                <option value="never">Never smoked</option>
+                <option value="former">Former smoker</option>
+                <option value="current">Current smoker</option>
+                <option value="No Info">No information</option>
               </select>
             </div>
 
             <div class="form-group">
-              <label>IMC (Ex: 27.5)</label>
+              <label>BMI (e.g. 27.5)</label>
               <input
                 type="number"
                 id="bmi"
@@ -147,7 +141,7 @@
             </div>
 
             <div class="form-group">
-              <label>HbA1c Level (Ex: 5.5)</label>
+              <label>HbA1c Level (e.g. 5.5)</label>
               <input
                 type="number"
                 id="hba1c"
@@ -158,12 +152,12 @@
             </div>
 
             <div class="form-group">
-              <label>Nível Glicose (mg/dL)</label>
+              <label>Glucose Level (mg/dL)</label>
               <input type="number" id="glucose" placeholder="140" required />
             </div>
 
             <button type="submit" class="btn-submit">
-              Calcular Risco Agora
+              Calculate Risk Now
             </button>
           </div>
         </form>
@@ -176,17 +170,17 @@
             <div class="risk-bar-bg">
               <div id="riskBarFill" class="risk-bar-fill"></div>
             </div>
-            <p id="resultDesc">Resultado gerado pela IA.</p>
+            <p id="resultDesc">AI-generated result.</p>
           </div>
         </div>
       </div>
     </section>
 
     <footer id="contact">
-      <p>&copy; 2024 GlucoMind IA. Previsão Inteligente.</p>
+      <p>&copy; 2024 GlucoMind AI. Intelligent Prediction.</p>
     </footer>
 
-    <!-- JS EXTERNO -->
+    <!-- EXTERNAL JS -->
     <script src="script.js"></script>
   </body>
 </html>
