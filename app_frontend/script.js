@@ -6,8 +6,10 @@ document
     const payload = {
       gender: document.getElementById("gender").value || "Female",
       age: parseFloat(document.getElementById("age").value) || 0,
-      hypertension: parseInt(document.getElementById("hypertension").value) || 0,
-      heart_disease: parseInt(document.getElementById("heart_disease").value) || 0,
+      hypertension:
+        parseInt(document.getElementById("hypertension").value) || 0,
+      heart_disease:
+        parseInt(document.getElementById("heart_disease").value) || 0,
       smoking_history:
         document.getElementById("smoking_history").value || "No Info",
       bmi: parseFloat(document.getElementById("bmi").value) || 0,
@@ -45,17 +47,17 @@ document
       if (riscoPercent >= 50) {
         resultCard.classList.add("result-high");
         title.innerText =
-          "SEU PERFIL É SEMELHANTE AO DE PESSOAS COM MAIOR PROBABILIDADE PARA DIABETES";
-        desc.innerText = `A IA estimou ${riscoPercent}% de probabilidade com base nos dados fornecidos. 
-Essas informações são apenas indicativas e não substituem avaliação profissional. 
-Se possível, considere conversar com um profissional de saúde.`;
+          "YOUR PROFILE IS SIMILAR TO PEOPLE WITH A HIGHER LIKELIHOOD OF DIABETES";
+        desc.innerText = `The AI estimated a ${riscoPercent}% probability based on the data provided.
+This information is only indicative and does not replace professional evaluation.
+If possible, consider consulting a healthcare professional.`;
         barFill.style.backgroundColor = "var(--risk-high)";
       } else {
         resultCard.classList.add("result-low");
         title.innerText =
-          "SEU PERFIL É SEMELHANTE AO DE PESSOAS COM MENOR PROBABILIDADE PARA DIABETES";
-        desc.innerText = `Probabilidade estimada: ${riscoPercent}%. 
-Este resultado não é um diagnóstico. Continue acompanhando sua saúde regularmente.`;
+          "YOUR PROFILE IS SIMILAR TO PEOPLE WITH A LOWER LIKELIHOOD OF DIABETES";
+        desc.innerText = `Estimated probability: ${riscoPercent}%.
+This result is not a diagnosis. Continue monitoring your health regularly.`;
         barFill.style.backgroundColor = "var(--risk-low)";
       }
 
